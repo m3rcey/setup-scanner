@@ -91,7 +91,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-zinc-950 text-zinc-100 p-4 pb-24">
-      <div className="max-w-md mx-auto">
+      <div className="max-w-sm sm:max-w-md mx-auto">
         {/* Header */}
         <header className="mb-6">
           <h1 className="text-2xl font-bold text-purple-400">Setup Scanner</h1>
@@ -154,7 +154,7 @@ function App() {
               </div>
             </div>
 
-            <div className="grid grid-cols-3 gap-2 mb-3">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-3">
               <div>
                 <label className="block text-xs text-zinc-500 mb-1">Entry</label>
                 <input
